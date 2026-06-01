@@ -1,7 +1,12 @@
-# Generated artifacts
-data/store.db
-data/test_store.db
-data/*.png
+# ─── Claude-only files (local session context, NOT for reviewers) ───────────
+CLAUDE.md
+MEMORY.md
+logs.md
+rules.md
+
+# ─── Generated artifacts ─────────────────────────────────────────────────────
+data/
+store-intelligence-submission.zip
 
 # Python
 __pycache__/
