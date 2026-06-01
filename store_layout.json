@@ -1,0 +1,42 @@
+{
+  "stores": [
+    {
+      "store_id": "STORE_BLR_002",
+      "name": "Brigade Road",
+      "city": "Bangalore",
+      "open_hour": 10,
+      "close_hour": 21,
+      "cameras": [
+        {"camera_id": "CAM_ENTRY_01", "type": "entry", "description": "Main entrance/exit threshold"},
+        {"camera_id": "CAM_FLOOR_01", "type": "floor", "description": "Main floor coverage"},
+        {"camera_id": "CAM_BILLING_01", "type": "billing", "description": "Billing counter area"}
+      ],
+      "zones": [
+        {"zone_id": "ENTRY", "camera_id": "CAM_ENTRY_01", "type": "entry"},
+        {"zone_id": "SKINCARE", "camera_id": "CAM_FLOOR_01", "sku_zone": "SKINCARE"},
+        {"zone_id": "MAKEUP", "camera_id": "CAM_FLOOR_01", "sku_zone": "MAKEUP"},
+        {"zone_id": "HAIRCARE", "camera_id": "CAM_FLOOR_01", "sku_zone": "HAIRCARE"},
+        {"zone_id": "FRAGRANCE", "camera_id": "CAM_FLOOR_01", "sku_zone": "FRAGRANCE"},
+        {"zone_id": "BILLING", "camera_id": "CAM_BILLING_01", "type": "billing"}
+      ]
+    },
+    {
+      "store_id": "STORE_BLR_001",
+      "name": "Indiranagar",
+      "city": "Bangalore",
+      "open_hour": 10,
+      "close_hour": 21,
+      "cameras": [
+        {"camera_id": "CAM_ENTRY_01", "type": "entry"},
+        {"camera_id": "CAM_FLOOR_01", "type": "floor"},
+        {"camera_id": "CAM_BILLING_01", "type": "billing"}
+      ],
+      "zones": [
+        {"zone_id": "ENTRY", "camera_id": "CAM_ENTRY_01"},
+        {"zone_id": "SKINCARE", "camera_id": "CAM_FLOOR_01"},
+        {"zone_id": "MAKEUP", "camera_id": "CAM_FLOOR_01"},
+        {"zone_id": "BILLING", "camera_id": "CAM_BILLING_01"}
+      ]
+    }
+  ]
+}

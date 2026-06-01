@@ -1,0 +1,36 @@
+# Generated artifacts
+data/store.db
+data/test_store.db
+data/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# YOLO model weights (auto-downloaded, don't commit)
+*.pt
+
+# Environment
+.env
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
