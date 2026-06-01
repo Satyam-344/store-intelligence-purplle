@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: store-intelligence-purplle
+    runtime: docker
+    repo: https://github.com/Satyam-344/store-intelligence-purplle
+    branch: master
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SKIP_PIPELINE
+        value: "true"
+      - key: DATABASE_URL
+        value: sqlite+aiosqlite:////app/data/store.db
+      - key: LOG_LEVEL
+        value: INFO
+    disk:
+      name: store-data
+      mountPath: /app/data
+      sizeGB: 1
