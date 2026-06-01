@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     store_layout_path: str = "./store_layout.json"
 
     # YOLO
-    yolo_model: str = "yolov11n.pt"
+    yolo_model: str = "yolo11n.pt"
     yolo_conf: float = 0.4
     yolo_iou: float = 0.5
 

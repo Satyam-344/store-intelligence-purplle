@@ -18,6 +18,9 @@ COPY scripts/ scripts/
 
 RUN mkdir -p /app/data /app/videos
 
+# Pre-download YOLO model weights so pipeline starts without internet access
+RUN python -c "from ultralytics import YOLO; YOLO('yolo11n.pt')" || true
+
 EXPOSE 8000
 
 # Start the API immediately; run video pipeline in background.
