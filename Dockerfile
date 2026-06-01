@@ -22,8 +22,8 @@ RUN mkdir -p /app/data /app/videos
 # Pre-download YOLO model weights so pipeline can run offline
 RUN python -c "from ultralytics import YOLO; YOLO('yolo11n.pt')" || true
 
-EXPOSE 8000
+EXPOSE 7860
 
-# Cloud/demo startup: seed demo data then start API
-# Set SKIP_PIPELINE=false + mount videos volume to run real detection
-CMD ["sh", "-c", "python scripts/seed_demo.py && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860} --workers 1"]
+# Startup: seed demo data then start API
+# HuggingFace Spaces injects PORT=7860 automatically
+CMD ["sh", "-c", "python scripts/seed_demo.py && uvicorn app.main:app --host 0.0.0.0 --port 7860 --workers 1"]
