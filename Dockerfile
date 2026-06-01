@@ -26,4 +26,4 @@ EXPOSE 8000
 
 # Cloud/demo startup: seed demo data then start API
 # Set SKIP_PIPELINE=false + mount videos volume to run real detection
-CMD ["sh", "-c", "python scripts/seed_demo.py && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --workers 1"]
+CMD ["sh", "-c", "python scripts/seed_demo.py && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860} --workers 1"]
